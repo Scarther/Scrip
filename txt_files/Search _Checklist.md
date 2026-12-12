@@ -145,7 +145,7 @@
 - [ ] **KnowEm** - https://knowem.com
 - [ ] **WhatsMyName** - https://whatsmyname.app
 - [ ] **Namecheckr** - https://www.namecheckr.com
-- [ ] **UserSearch.org** - https://usersearch.org
+- [ ] **UserSearch.com** - https://usersearch.com/
 - [ ] **Instant Username Search** - https://instantusername.com
 
 ### Social Media (Direct URL check)
